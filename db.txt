@@ -1,0 +1,28 @@
+ "_id": {
+    "$oid": "65728c65f64620fdd5df7b8d"
+  },
+  "username": "Test",
+  "password": "532eaabd9574880dbf76b9b8cc00832c20a6ec113d682299550d7a6e0f345e25",
+  "fingerprint": [
+    877746878
+  ],
+  "ip": "127.0.0.1",
+  "settings": {
+    "bin": "4680056",
+    "proxy": "rp.proxyscrape.com:6060:p0vl5i8rnh7t2c0-country-sg:i4bhqwr6umv9p0h",
+    "logs": [
+      "yellow:yellow:TRYING CARD: 4750556102909756|06|27",
+      "red:red:CARD DECLINED : generic_decline",
+      "yellow:yellow:TRYING CARD: 4750556102906455|02|27",
+      "red:red:CARD DECLINED : incorrect_number",
+      "yellow:yellow:TRYING CARD: 4750556102908139|01|24",
+      "red:red:CARD DECLINED : incorrect_number",
+      "yellow:yellow:TRYING CARD: 4750556102901001|04|29",
+      "yellow:yellow:TRYING CARD: 4680056234367770|01|24",
+      "yellow:yellow:TRYING CARD: 4680056444070925|04|30",
+      "red:red:CARD DECLINED : payment_intent_authentication_failure"
+    ]
+  },
+  "role": "stable",
+  "invites": {}
+}
